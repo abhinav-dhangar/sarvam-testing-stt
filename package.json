@@ -1,0 +1,26 @@
+{
+  "name": "worker_boilerplate",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev-start": "nodemon --watch dist --exec \"node dist/index.js\"",
+    "start": "tsc -b && node dist/index.js",
+    "dev-watch": "tsc --watch",
+    "dev": "npx concurrently \"npm run dev-watch \" \"npm run dev-start\""
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "chalk": "^4.1.0",
+    "nodemon": "^3.1.0",
+    "ora": "^5.4.1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "sarvamai": "^1.1.6",
+    "typescript": "^5.9.3"
+  }
+}
